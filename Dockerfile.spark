@@ -1,0 +1,17 @@
+FROM apache/spark:latest
+
+USER root
+
+# Install Python pip
+RUN apt-get update && \
+    apt-get install -y python3-pip && \
+    rm -rf /var/lib/apt/lists/*
+
+# Install Python dependencies
+RUN pip3 install --no-cache-dir \
+    cassandra-driver \
+    pyspark
+
+WORKDIR /opt/spark-apps
+
+USER root

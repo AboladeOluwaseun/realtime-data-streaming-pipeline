@@ -1,0 +1,26 @@
+[2025-11-10T11:27:07.472+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-10T11:27:07.510+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: user_automation.stream_data_from_api manual__2025-11-10T11:26:53.773790+00:00 [queued]>
+[2025-11-10T11:27:07.530+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: user_automation.stream_data_from_api manual__2025-11-10T11:26:53.773790+00:00 [queued]>
+[2025-11-10T11:27:07.533+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 1
+[2025-11-10T11:27:07.575+0000] {taskinstance.py:2879} INFO - Executing <Task(PythonOperator): stream_data_from_api> on 2025-11-10 11:26:53.773790+00:00
+[2025-11-10T11:27:07.604+0000] {standard_task_runner.py:72} INFO - Started process 460 to run task
+[2025-11-10T11:27:07.618+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'user_automation', 'stream_data_from_api', 'manual__2025-11-10T11:26:53.773790+00:00', '--job-id', '13', '--raw', '--subdir', 'DAGS_FOLDER/kafka_stream.py', '--cfg-path', '/tmp/tmp9x1n8kc3']
+[2025-11-10T11:27:07.627+0000] {standard_task_runner.py:105} INFO - Job 13: Subtask stream_data_from_api
+[2025-11-10T11:27:07.818+0000] {task_command.py:467} INFO - Running <TaskInstance: user_automation.stream_data_from_api manual__2025-11-10T11:26:53.773790+00:00 [running]> on host 91af9f5f0735
+[2025-11-10T11:27:07.973+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='maxibrain' AIRFLOW_CTX_DAG_ID='user_automation' AIRFLOW_CTX_TASK_ID='stream_data_from_api' AIRFLOW_CTX_EXECUTION_DATE='2025-11-10T11:26:53.773790+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-10T11:26:53.773790+00:00'
+[2025-11-10T11:27:07.976+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-10T11:27:08.523+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.19.0.5', 29092)]>: connecting to kafka:29092 [('172.19.0.5', 29092) IPv4]
+[2025-11-10T11:27:08.527+0000] {conn.py:1205} INFO - Probing node bootstrap-0 broker version
+[2025-11-10T11:27:08.530+0000] {conn.py:410} INFO - <BrokerConnection node_id=bootstrap-0 host=kafka:29092 <connecting> [IPv4 ('172.19.0.5', 29092)]>: Connection complete.
+[2025-11-10T11:27:08.641+0000] {conn.py:1267} INFO - Broker version identified as 2.5.0
+[2025-11-10T11:27:08.643+0000] {conn.py:1268} INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+[2025-11-10T11:27:09.838+0000] {conn.py:380} INFO - <BrokerConnection node_id=1 host=kafka:29092 <connecting> [IPv4 ('172.19.0.5', 29092)]>: connecting to kafka:29092 [('172.19.0.5', 29092) IPv4]
+[2025-11-10T11:27:09.841+0000] {conn.py:410} INFO - <BrokerConnection node_id=1 host=kafka:29092 <connecting> [IPv4 ('172.19.0.5', 29092)]>: Connection complete.
+[2025-11-10T11:27:09.843+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-0 host=kafka:29092 <connected> [IPv4 ('172.19.0.5', 29092)]>: Closing connection. 
+[2025-11-10T11:28:08.729+0000] {conn.py:919} INFO - <BrokerConnection node_id=1 host=kafka:29092 <connected> [IPv4 ('172.19.0.5', 29092)]>: Closing connection. 
+[2025-11-10T11:28:08.732+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-11-10T11:28:08.761+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-10T11:28:08.763+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=user_automation, task_id=stream_data_from_api, run_id=manual__2025-11-10T11:26:53.773790+00:00, execution_date=20251110T112653, start_date=20251110T112707, end_date=20251110T112808
+[2025-11-10T11:28:08.817+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2025-11-10T11:28:08.859+0000] {taskinstance.py:3891} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-10T11:28:08.863+0000] {local_task_job_runner.py:240} INFO - ::endgroup::
